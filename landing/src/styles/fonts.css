@@ -1,0 +1,27 @@
+@font-face {
+  font-family: 'Actay';
+  src: url('../fonts/Actay/Actay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Actay';
+  src: url('../fonts/Actay/Actay-RegularItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Actay Wide';
+  src: url('../fonts/Actay/ActayWide-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Actay Wide';
+  src: url('../fonts/Actay/ActayWide-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}

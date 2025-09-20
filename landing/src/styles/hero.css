@@ -1,0 +1,18 @@
+.hero {
+    text-align: center;
+}
+
+.hero__title {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFF;
+    font-family: 'Actay Wide', sans-serif;
+    margin: 0 0 48px 0;
+}
+
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 35px;
+    margin: 0 0 30px 0;
+  }
+}
